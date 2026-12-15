@@ -155,6 +155,26 @@
   li { margin-bottom: 0.3rem; }
   li::marker { color: var(--accent); }
 
+  .subproject { margin-top: 0.75rem; break-inside: avoid; }
+  .subproject-title { font-weight: 600; font-size: 0.96rem; color: var(--ink); margin-bottom: 0.2rem; }
+  .entry-multi { break-inside: auto; }
+  .entry-multi > .entry-head, .entry-multi > .entry-org { break-after: avoid; }
+  code {
+    font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", monospace;
+    font-size: 0.86em;
+  }
+  .star-list { list-style: none; padding-left: 0; margin: 0.45rem 0 0 0; }
+  .star-list li { margin-bottom: 0.28rem; padding-left: 0.65rem; border-left: 2px solid var(--rule); }
+  .star-label {
+    font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", monospace;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    color: var(--accent);
+    margin-right: 0.35rem;
+  }
+
   .note { font-size: 0.88rem; color: var(--ink-soft); margin: 0 0 0.9rem 0; }
 
   .skill-row { margin-bottom: 0.5rem; font-size: 0.95rem; break-inside: avoid; }
@@ -198,7 +218,7 @@
       --accent-soft: #DCEAE6;
       --accent2: #B5691F;
     }
-    @page { size: A4; margin: 15mm 16mm; }
+    @page { size: A4; margin: 11.5mm 14mm; }
     html, body {
       background: #ffffff;
       -webkit-print-color-adjust: exact;
@@ -207,24 +227,32 @@
     body {
       max-width: none;
       padding: 0;
-      font-size: 10.4pt;
-      line-height: 1.38;
+      font-size: 9.25pt;
+      line-height: 1.29;
     }
     .actions, footer { display: none; }
-    h1 { font-size: 19pt; }
-    .tagline { font-size: 8.4pt; margin-bottom: 0.5rem; }
-    .contact { font-size: 8.2pt; }
+    h1 { font-size: 18pt; }
+    .tagline { font-size: 8pt; margin-bottom: 0.4rem; }
+    .contact { font-size: 7.9pt; }
     .contact a { border-bottom: none; }
     a { color: var(--ink); text-decoration: none; }
-    section { margin-top: 1.05rem; break-inside: auto; }
-    h2 { font-size: 8.4pt; margin-bottom: 0.5rem; break-after: avoid; }
-    .entry { margin-bottom: 0.62rem; }
-    .entry-title { font-size: 10.6pt; }
-    .entry-org { font-size: 9.6pt; }
-    .entry-date { font-size: 8.2pt; }
-    li { margin-bottom: 0.12rem; }
-    .pub, .skill-row, .tags, .note { font-size: 9.6pt; }
-    .rule-pair { margin: 0.6rem 0 0.7rem; }
+    section { margin-top: 0.76rem; break-inside: auto; }
+    h2 { font-size: 8pt; margin-bottom: 0.36rem; break-after: avoid; }
+    .summary { margin-bottom: 0.42rem; }
+    .entry { margin-bottom: 0.44rem; }
+    .entry-title { font-size: 9.8pt; }
+    .entry-org { font-size: 8.9pt; }
+    .entry-date { font-size: 7.9pt; }
+    li { margin-bottom: 0.08rem; }
+    .subproject { margin-top: 0.34rem; }
+    .subproject-title { font-size: 9.1pt; margin-bottom: 0.08rem; }
+    .star-list { margin-top: 0.16rem; }
+    .star-list li { margin-bottom: 0.1rem; padding-left: 0.45rem; }
+    .star-label { font-size: 7pt; }
+    .pub, .skill-row, .tags, .note { font-size: 8.85pt; }
+    .pub { margin-bottom: 0.4rem; }
+    .skill-row { margin-bottom: 0.28rem; }
+    .rule-pair { margin: 0.45rem 0 0.52rem; }
   }
 </style>
 </head>
@@ -232,7 +260,7 @@
 
 <header>
   <h1>Daniel Cruz Gutiérrez</h1>
-  <div class="tagline">Environmental Data Scientist — Climate, Energy &amp; Geospatial Risk</div>
+  <div class="tagline">Interdisciplinary Computational Ecologist — Complex Socioecological Systems, Climate &amp; Uncertainty</div>
   <div class="rule-pair"><span></span><span></span></div>
   <div class="contact">
     <span>Bogotá, Colombia</span>
@@ -244,46 +272,42 @@
 
 <nav class="actions">
   <a class="primary" href="cv/CV_Daniel_Cruz_PhD.pdf">Download CV (PDF)</a>
-  <a href="research/phd_proposal_bogota_2column_onepage.pdf">Research proposal</a>
   <a href="https://github.com/00danielcruz11-lang/phd-data-science-portfolio">Research portfolio</a>
 </nav>
 
 <section>
 <h2>Research Profile</h2>
 <p class="summary">
-My academic path has moved progressively from ecology to energy systems to climate and geospatial machine
-learning. I use statistical downscaling, neural networks, spatial statistics, and decision-making under uncertainty
-to study climate, energy, and infrastructure systems, and I bring hands-on experience with real satellite,
-climate-model, and land-parcel datasets. I am seeking a fully funded PhD
-that builds on this trajectory — Earth observation, climate/infrastructure risk, or environmental data science —
-while deepening my mathematical and statistical foundations.
+I am an interdisciplinary computational ecologist studying the dynamics, mathematical representation, and
+uncertainty of complex socioecological systems. My academic trajectory began in ecology, expanded into climate
+modelling, energy systems, Earth observation, and data science, and has progressively moved from observing
+environmental systems to modelling their dynamics, questioning model reliability, and engaging complexity science,
+epistemology, and the relationship between scientific knowledge and decision-making.
+</p>
+<p class="summary">
+What connects these domains is a recurring question: <em>how can we represent the complexity of reality without
+losing the relationships, uncertainties, and emergent properties that make it complex in the first place?</em>
+Scientific knowledge does not merely describe reality; through human action, it participates in transforming it.
+I investigate how science abstracts reality into mathematical models, translates those models into language, and
+how those representations acquire agency within society—shaping environmental decisions and transforming the
+systems they were built to describe.
 </p>
 <p class="tags">
-<b>Research interests:</b> climate &amp; infrastructure risk · remote sensing &amp; Earth observation ·
-energy and infrastructure systems · statistical learning &amp; decision-making under uncertainty ·
-spatiotemporal modelling
+<b>Research interests:</b> complexity science · mathematical ecology · socioecological systems · metacoupling ·
+uncertainty propagation · systemic risk · epistemology &amp; model reliability · GeoAI &amp; Earth observation ·
+knowledge graphs · computational linguistics · ecological restoration &amp; environmental ethics
 </p>
-</section>
-
-<section>
-<h2>Research Proposal</h2>
-<div class="entry">
-  <div class="entry-head">
-    <span class="entry-title">Extreme Climate Spells and Urban Resilience in Bogotá, Colombia</span>
-    <span class="entry-date">Draft</span>
-  </div>
-  <div class="entry-org">Spatially explicit climate-impact analysis for PhD applications</div>
-  <ul>
-    <li>Proposes a Bogotá-focused study of persistent temperature and precipitation anomalies, asking when
-      climatic extremes become measurable human impacts and why similar events produce uneven outcomes across
-      urban space.</li>
-    <li>Connects ERA5-Land and local observations with mortality, socioeconomic, demographic, land-cover, green
-      space, impervious-surface, health-access, and district risk datasets to build a spatial resilience framework.</li>
-    <li>Positions my doctoral interests at the intersection of climate extremes, public health, geospatial AI,
-      spatial statistics, and interpretable vulnerability/resilience modelling.</li>
-  </ul>
-  <p class="note"><a href="research/phd_proposal_bogota_2column_onepage.pdf">Read the one-page proposal (PDF)</a>.</p>
-</div>
+<p class="tags" style="margin-top:0.4rem;">
+<b>Methodological trajectory:</b> <em>Established</em> — remote sensing &amp; GIS · spatiotemporal analysis · climate &amp;
+hydrological modelling · machine learning · statistical downscaling · clustering · HPC · change detection.
+<em>Doctoral directions</em> — network science · nonlinear dynamics · Bayesian modelling · uncertainty propagation ·
+causal inference · agent-based modelling · knowledge graphs · computational linguistics · participatory modelling.
+</p>
+<p class="tags" style="margin-top:0.4rem;">
+<b>Guiding questions:</b> socioecological emergence · cascading uncertainty · uneven climate impacts · model
+assumptions &amp; reliability · cross-disciplinary knowledge graphs · language &amp; collective behaviour · restoration
+feedbacks · more-than-human ethics
+</p>
 </section>
 
 <section>
@@ -291,13 +315,13 @@ spatiotemporal modelling
 
 <div class="entry">
   <div class="entry-head">
-    <span class="entry-title">M.Sc. Energy and Sustainability</span>
+    <span class="entry-title">M.Sc. Energy and Sustainability — <em>Cum Laude</em></span>
     <span class="entry-date">2024 – 2026</span>
   </div>
   <div class="entry-org">Pontificia Universidad Javeriana, Bogotá, Colombia — Faculty of Engineering</div>
   <ul>
     <li>Thesis: <em>"On the Edge of Uncertainty: Estimating the Impacts of Climate Change on the Hydroelectric
-      Generation of the 'El Guavio' Dam in Cundinamarca, Colombia"</em> (advisor: Prof. Nelson Obregón Neira, in press).
+      Generation of the 'El Guavio' Dam in Cundinamarca, Colombia"</em> (advisor: Prof. Nelson Obregón Neira).
       Statistically downscaled CMIP6 scenarios to the basin scale, trained a multilayer-perceptron neural network
       for reservoir inflow prediction, and used multidimensional clustering to derive operating rules.</li>
   </ul>
@@ -317,30 +341,7 @@ spatiotemporal modelling
 </section>
 
 <section>
-<h2>Research &amp; Professional Experience</h2>
-
-<div class="entry">
-  <div class="entry-head">
-    <span class="entry-title">Data Scientist — Energy Research</span>
-    <span class="entry-date">Jun. 2026 – Present</span>
-  </div>
-  <div class="entry-org">Aterio (Vancouver, Canada) — Remote, Bogotá</div>
-  <ul>
-    <li>Own the land-parcel and satellite change-detection data products over a proprietary inventory of 8,870 US
-      data-center buildings, from acquisition through production pipelines and analyst review tooling — direct,
-      applied experience in Earth observation and infrastructure monitoring at scale.</li>
-    <li>Built a satellite change-detection review platform over Sentinel-2, Planet, Vantor, and Airbus imagery
-      (Supabase edge functions, React/TypeScript UI), and diagnosed a defect where unbounded Sentinel-2 queries
-      caused every run to compare an image against itself.</li>
-    <li>Designed a Python parcel-acquisition pipeline with three-layer deduplication (coordinate matching, purchase
-      history, R-tree point-in-polygon) against a per-record-billed API, cutting billed lookups 43–93% below one
-      call per site.</li>
-    <li>Resolved corporate ownership across single-purpose LLCs by normalizing mailing addresses, owner names, and
-      tax-agent records, exposing 83 owner clusters at no additional API cost.</li>
-    <li>Delivered a corpus of 1,170 US land parcels (121 attributes, 45 states) linked to 4,973 data-center
-      buildings.</li>
-  </ul>
-</div>
+<h2>Academic &amp; Research Experience</h2>
 
 <div class="entry">
   <div class="entry-head">
@@ -348,31 +349,67 @@ spatiotemporal modelling
     <span class="entry-date">Dec. 2025 – Apr. 2026</span>
   </div>
   <div class="entry-org">Okinawa Institute of Science and Technology (OIST), Okinawa, Japan</div>
-  <ul>
-    <li>Configured and executed General Circulation Model (CESM) experiments on HPC clusters in Linux/Ubuntu
-      environments, producing sea-surface-temperature, vertical-wind-shear, and solar-activity scenario outputs.</li>
-    <li>Analyzed extreme-event behaviour — hurricane genesis, track, and intensity — across multi-model ensembles,
-      benchmarked against observational datasets.</li>
+  <ul class="star-list">
+    <li><span class="star-label">Situation</span> Assessing how coupled ocean–atmosphere variability and external forcing drive tropical cyclone extremes requires controlled climate-model experiments beyond sparse historical records.</li>
+    <li><span class="star-label">Task</span> Configure and execute coupled General Circulation Model (CESM) simulations on high-performance computing (HPC) clusters and evaluate extreme-event responses across multi-model ensembles.</li>
+    <li><span class="star-label">Action</span> Set up and ran CESM experiments in Linux/Ubuntu HPC environments varying sea-surface temperature, vertical wind shear, and solar activity, and analyzed hurricane genesis, track, and intensity against observational benchmarks.</li>
+    <li><span class="star-label">Result</span> Produced scenario simulation outputs and ensemble–observation diagnostics quantifying how ocean–atmosphere drivers shape tropical cyclone behaviour.</li>
   </ul>
 </div>
 
-<div class="entry">
+<div class="entry entry-multi">
   <div class="entry-head">
     <span class="entry-title">Research Associate</span>
     <span class="entry-date">Jun. 2024 – Nov. 2025</span>
   </div>
   <div class="entry-org">Pontificia Universidad Javeriana, Bogotá, Colombia</div>
-  <ul>
-    <li><b>Hydropower &amp; climate risk</b> (M.Sc. thesis, ECOPAN / Civil Engineering): built and compared Random
-      Forest, MLP neural network, fuzzy-logic, and clustering models for reservoir-inflow and dam-operation
-      scenario analysis under CMIP6-downscaled climate projections.</li>
-    <li><b>Geospatial &amp; remote sensing</b> (with IGAC and the Alexander von Humboldt Institute): automated
-      Sentinel/Landsat workflows in Google Earth Engine — NDVI time series, Random Forest land-cover classification
-      on CORINE Land Cover, radiometric correction — producing the human-footprint and landscape-connectivity
-      analyses behind two published research chapters.</li>
-    <li><b>Climate extremes &amp; public health</b> (Dept. of Civil Engineering): curated climate extreme indices
-      (heatwave duration, extreme precipitation) in Python/R and correlated them with mortality data for
-      respiratory and circulatory disease in Spain (manuscript in preparation).</li>
+
+  <div class="subproject">
+    <div class="subproject-title">Geospatial &amp; Remote Sensing — Landscape Connectivity (with IGAC &amp; Alexander von Humboldt Institute)</div>
+    <ul class="star-list">
+      <li><span class="star-label">Situation</span> Evaluating how human pressures and post-Peace Agreement land-use change fragment ecosystems in Guaviare and the Orinoquía required reproducible regional-scale spatial indicators.</li>
+      <li><span class="star-label">Task</span> Quantify historical and prospective human-footprint and landscape-connectivity dynamics across multi-temporal satellite records.</li>
+      <li><span class="star-label">Action</span> Automated Sentinel and Landsat workflows in Google Earth Engine (radiometric correction, NDVI time series, Random Forest classification on CORINE Land Cover) to model human footprint and landscape connectivity.</li>
+      <li><span class="star-label">Result</span> Delivered the geospatial analyses published in two peer-reviewed chapters/reports (<em>Geografías para la Vida</em>, IGAC, 2024; <em>Bio Report</em>, Alexander von Humboldt Institute, 2024).</li>
+    </ul>
+  </div>
+
+  <div class="subproject">
+    <div class="subproject-title">Hydropower &amp; Climate Risk (M.Sc. thesis, ECOPAN / Civil Engineering)</div>
+    <ul class="star-list">
+      <li><span class="star-label">Situation</span> Hydroelectric generation at Colombia's El Guavio dam faces shifting inflow regimes under climate change that challenge static reservoir operating rules.</li>
+      <li><span class="star-label">Task</span> Model basin-scale hydrological inflows and evaluate adaptive dam-operation scenarios under future climate projections.</li>
+      <li><span class="star-label">Action</span> Statistically downscaled CMIP6 scenarios and built and compared Random Forest, MLP neural network, fuzzy-logic, and clustering models for reservoir-inflow prediction and operating-rule analysis.</li>
+      <li><span class="star-label">Result</span> Produced an uncertainty-aware inflow and dam-operation framework forming the M.Sc. thesis.</li>
+    </ul>
+  </div>
+
+  <div class="subproject">
+    <div class="subproject-title">Climate Extremes &amp; Public Health (Dept. of Civil Engineering)</div>
+    <ul class="star-list">
+      <li><span class="star-label">Situation</span> Understanding climate-related health risk requires linking persistent extreme weather events to population mortality outcomes.</li>
+      <li><span class="star-label">Task</span> Quantify associations between extreme heat/precipitation regimes and respiratory and circulatory mortality in Spain.</li>
+      <li><span class="star-label">Action</span> Curated climate extreme indices (heatwave duration, extreme precipitation) in Python and R and correlated them with regional mortality records.</li>
+      <li><span class="star-label">Result</span> Established the empirical climate–mortality dataset and statistical findings supporting a manuscript in preparation.</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<section>
+<h2>Industry Experience</h2>
+
+<div class="entry">
+  <div class="entry-head">
+    <span class="entry-title">Data Scientist — Energy Research</span>
+    <span class="entry-date">Jun. 2026 – Present</span>
+  </div>
+  <div class="entry-org">Aterio (Vancouver, Canada) — Remote, Bogotá</div>
+  <ul class="star-list">
+    <li><span class="star-label">Situation</span> Tracking US data-center expansion across a proprietary inventory of 8,870 buildings required scalable satellite change detection and land-parcel/ownership intelligence without redundant per-record API fees.</li>
+    <li><span class="star-label">Task</span> Own the land-parcel acquisition, corporate entity resolution, and multi-sensor satellite change-detection review products from production pipelines to analyst tooling.</li>
+    <li><span class="star-label">Action</span> Built a Python parcel pipeline with three-layer deduplication (coordinate matching, purchase history, R-tree point-in-polygon), normalized mailing addresses/owner names/tax-agent records to resolve LLCs, and built a review platform over Sentinel-2, Planet, Vantor, and Airbus imagery (Supabase edge functions, React/TypeScript UI) while fixing an unbounded Sentinel-2 query defect that compared images against themselves.</li>
+    <li><span class="star-label">Result</span> Cut billed API lookups 43–93% below one call per site, exposed 83 corporate owner clusters at zero extra API cost, and delivered a corpus of 1,170 US land parcels (121 attributes, 45 states) linked to 4,973 data-center buildings.</li>
   </ul>
 </div>
 
@@ -382,10 +419,11 @@ spatiotemporal modelling
     <span class="entry-date">Jan. – Aug. 2023</span>
   </div>
   <div class="entry-org">Brigard Urrutia, Bogotá, Colombia</div>
-  <ul>
-    <li>Built and quality-controlled the environmental and operational GIS datasets behind client risk assessments
-      at a top-tier Colombian law firm, including a precipitation model for agricultural planning and a
-      runoff-based flood-risk assessment.</li>
+  <ul class="star-list">
+    <li><span class="star-label">Situation</span> Legal and environmental advisory teams at a top-tier Colombian law firm required validated spatial risk data to evaluate agricultural and flood exposure for client projects.</li>
+    <li><span class="star-label">Task</span> Build and quality-control environmental and operational GIS datasets supporting client risk assessments.</li>
+    <li><span class="star-label">Action</span> Processed and audited spatial layers and developed a precipitation model for agricultural planning alongside a runoff-based flood-risk assessment.</li>
+    <li><span class="star-label">Result</span> Delivered quality-controlled GIS datasets and hazard models directly informing client environmental and operational risk evaluations.</li>
   </ul>
 </div>
 </section>
@@ -399,11 +437,11 @@ full code at <a href="https://github.com/00danielcruz11-lang/phd-data-science-po
   <div class="entry-head">
     <span class="entry-title">Water Catchment Decision Agent Under Uncertainty</span>
   </div>
-  <ul>
-    <li>Prototype decision-making agent for reservoir operation under stochastic drought/flood hazard scenarios:
-      a water-balance impact model coupled with a Markov decision process, solved by value iteration and evaluated
-      by Monte Carlo policy simulation. Connects two research directions — generative modelling of hazard scenarios
-      and optimization under uncertainty for climate adaptation.</li>
+  <ul class="star-list">
+    <li><span class="star-label">Situation</span> Reservoir operators must balance drought and flood risks when hydroclimatic inflows are stochastic and climate regimes shift.</li>
+    <li><span class="star-label">Task</span> Prototype an uncertainty-aware decision agent to evaluate adaptive reservoir operating policies.</li>
+    <li><span class="star-label">Action</span> Coupled a water-balance impact model with stochastic drought/flood hazard scenarios and a Markov decision process solved by value iteration and evaluated via Monte Carlo policy simulation.</li>
+    <li><span class="star-label">Result</span> Produced an open, reproducible prototype linking hazard scenario modelling with optimization under uncertainty for climate adaptation.</li>
   </ul>
 </div>
 
@@ -411,10 +449,11 @@ full code at <a href="https://github.com/00danielcruz11-lang/phd-data-science-po
   <div class="entry-head">
     <span class="entry-title">Geospatial Human Footprint Analysis</span>
   </div>
-  <ul>
-    <li>Composite human-pressure index built from VIIRS nighttime lights, distance-to-settlement and distance-to-road
-      surfaces, land-cover reclassification, and neighborhood-texture fragmentation, implemented in Google Earth
-      Engine and Python (geemap, rasterio).</li>
+  <ul class="star-list">
+    <li><span class="star-label">Situation</span> Measuring cumulative anthropogenic pressure across landscapes requires integrating heterogeneous spatial drivers into a transparent composite index.</li>
+    <li><span class="star-label">Task</span> Build a reproducible geospatial workflow for multi-layer human-footprint and fragmentation mapping.</li>
+    <li><span class="star-label">Action</span> Combined VIIRS nighttime lights, distance-to-settlement and distance-to-road surfaces, land-cover reclassification, and neighborhood-texture fragmentation in Google Earth Engine and Python (<code>geemap</code>, <code>rasterio</code>).</li>
+    <li><span class="star-label">Result</span> Delivered an auditable Earth-observation and Python pipeline quantifying spatial human pressure and landscape fragmentation.</li>
   </ul>
 </div>
 </section>
@@ -429,7 +468,7 @@ full code at <a href="https://github.com/00danielcruz11-lang/phd-data-science-po
   of the Orinoquía.</em> Bio Report. Alexander von Humboldt Biological Resources Research Institute.</div>
 <div class="pub">3. Cruz Gutiérrez, D. &amp; Obregón Neira, N. <em>On the Edge of Uncertainty: Estimating the
   Impacts of Climate Change on the Hydroelectric Generation of the "El Guavio" Dam in Cundinamarca,
-  Colombia.</em> M.Sc. Thesis, Pontificia Universidad Javeriana. <em>In press.</em></div>
+  Colombia.</em> M.Sc. Thesis, Pontificia Universidad Javeriana.</div>
 <div class="pub pub-note">Manuscript in preparation: extreme heat and public-health outcomes (respiratory and
   circulatory mortality) in Spain, with the Dept. of Civil Engineering, Pontificia Universidad Javeriana.</div>
 </section>
@@ -437,6 +476,7 @@ full code at <a href="https://github.com/00danielcruz11-lang/phd-data-science-po
 <section>
 <h2>Awards &amp; Scholarships</h2>
 <ul>
+  <li><em>Cum Laude</em> honours distinction, M.Sc. in Energy and Sustainability, Pontificia Universidad Javeriana (2026).</li>
   <li>Merit scholarship, M.Sc. in Energy and Sustainability, Pontificia Universidad Javeriana (2024).</li>
 </ul>
 </section>
